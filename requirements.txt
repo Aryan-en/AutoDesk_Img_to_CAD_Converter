@@ -1,0 +1,18 @@
+# Image-to-CAD Converter — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core image processing ──────────────────────────────────────────────────
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# ── CAD / vector output ────────────────────────────────────────────────────
+ezdxf>=1.1.0          # DXF generation
+svgwrite>=1.4.3       # SVG generation (optional export)
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+# (stdlib only — no extra deps needed for current feature set)
+
+# ── Development / testing (optional) ──────────────────────────────────────
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# Pillow>=10.0.0        # useful for generating test images
